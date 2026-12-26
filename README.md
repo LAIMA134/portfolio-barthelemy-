@@ -7,8 +7,8 @@ Site portfolio statique professionnel de **LAÏMA SANNI Barthélémy** — Infir
 - `index.html` — Structure sémantique complète (accueil, à propos, parcours filtrable, compétences, diplômes & autorisations, contact).
 - `style.css` — Design éditorial clinique responsive, thème clair/sombre et feuille de style d'impression A4 (`Imprimer le CV`).
 - `script.js` — Navigation mobile, filtres du parcours, copie rapide des coordonnées, thème clair/sombre, animations au défilement et formulaire `mailto:` / WhatsApp.
-- `assets/portrait-hero.jpg` — Portrait professionnel.
-- `assets/bloc-operatoire.jpg` — Photo en tenue de bloc opératoire.
+  ![Bloc opératoire@]bloc-operatoire.jpg
+! [Portrait]
 
 ## Déploiement sur GitHub Pages
 
